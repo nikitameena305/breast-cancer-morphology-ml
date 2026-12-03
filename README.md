@@ -1,4 +1,8 @@
-# Breast Cancer Morphology ML
+# Nuclear morphology and breast tumour diagnosis
+
+**Biological data analysis · Supervised and unsupervised learning · Python**
+
+[Research portfolio](https://github.com/nikitameena305/NeuropathicPain_Model/blob/main/PORTFOLIO.md) | [Notebooks](notebooks/) | [Results](results/) | [Figures](figures/)
 
 [![Verify notebooks](https://github.com/nikitameena305/breast-cancer-morphology-ml/actions/workflows/verify.yml/badge.svg)](https://github.com/nikitameena305/breast-cancer-morphology-ml/actions/workflows/verify.yml)
 
@@ -6,11 +10,9 @@ Reproducible supervised and unsupervised machine-learning analysis of breast-tum
 
 ## Research question
 
-1.Can machine learning algorithms accurately predict whether a tumor is benign or malignant based on cellular morphology?
-
-2. Do the morphological features naturally separate the samples into distinct subpopulations that align with the clinical diagnostic classes
-
-3. What are the key features driving the separation between benign and malignant samples?
+1. Can machine learning distinguish benign and malignant tumours based on nuclear morphology?
+2. Do naturally occurring clusters align with diagnostic classes?
+3. Which morphology features contribute most to the separation?
 
 ## Dataset
 
@@ -30,6 +32,10 @@ The notebooks do not depend on a Colab-only upload. They look for a local CSV wh
 - **Robustness:** 5-fold stratified cross-validation
 
 ## Main findings
+
+![Cross-validation accuracy comparison](figures/cross_validation_accuracy.svg)
+
+*Comparison of the repository's Python notebook models. The reported metrics below refer to this implementation and evaluation protocol.*
 
 ### Supervised test-set results
 
